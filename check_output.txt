@@ -1,0 +1,34 @@
+=== [1/4] Primary zero-float exact-arithmetic verifier (isolated -I -B -OO) ===
+CHECK_0_TRANSCENDENTALS=PASS
+CHECK_1_LEE_YANG_KERNELS=PASS
+CHECK_2_F2_SIGN_ALGEBRA=PASS
+CHECK_3_FINITE_GRAPHS=PASS
+CHECK_4_SPECTRAL_GROWTH=PASS
+CHECK_5_SECTION6_BOUNDS=PASS
+CHECK_6_LOCALITY_PROP75=PASS
+CHECK_7_MAIN_THEOREMS=PASS
+EXACT_CHECKS_PASSED=4395
+SUMMARY_JSON={"C_3": 220, "C_A": 235, "C_P": "1e18", "C_SS": 7050, "C_lin": "1e22", "D": "2^42", "L": "10^793", "L_0": "2^41", "M": "2^158", "alpha": "49/32", "c_A": "10^-27", "c_D4": "10^-2780000", "c_box": "10^-1860000", "delta_star": "10^-693651", "eps_exact_lb": "10^-11160021", "eps_star": "10^-11200000", "eta": "10^-2402", "eta_0": "10^-369", "exact_checks": 4395, "r_0": "2^768223", "spectral_floor": "1/100", "t": "10^7206", "thm13_A_coeff": "1.3e-13", "thm13_B_coeff": "4e-14", "thm13_b": "c/350", "zeta": "10^-2351"}
+BYTE_IDENTICAL_SUMMARY=PASS
+=== [2/4] Independent cross-verifier & AST zero-float/zero-assert audit ===
+INDEPENDENT_CHECK=PASS ast_assert=0 ast_float_lit=0 ast_float_name=0 banned_imports=0
+=== [3/4] Flag-invariance replay check (default flags, -B) ===
+REPLAY_FLAGS_INVARIANT=PASS
+=== [4/4] 16-case adversarial tamper suite ===
+TAMPER_REJECT t01_spectral_floor_99: FAILED: 2 cosh^2(3 ln(1+sqrt(2))) = 100
+TAMPER_REJECT t02_C_1_35_35: FAILED: Prop 3.5(1): G(1/m,1/m,1/m) <= 37 X_m
+TAMPER_REJECT t03_C_A_230: FAILED: Prop 3.5(1): A_m <= 235 X_m
+TAMPER_REJECT t04_C_3_215: FAILED: Prop 3.5(3): C_3 = 220 for X_m >= 660
+TAMPER_REJECT t05_C_P_half: FAILED: C_P = 1e18
+TAMPER_REJECT t06_C_lin_half: FAILED: C_lin = 1e22
+TAMPER_REJECT t07_D_k_40: FAILED: D = 2 L_0
+TAMPER_REJECT t08_M_k_150: FAILED: Prop 7.5: 8*C_3*(C_lin/2)/M <= 320/L_0^2
+TAMPER_REJECT t09_delta_cbrt: FAILED: xi_r <= xi_*
+TAMPER_REJECT t10_Omega_too_big: FAILED: E10 term 1 <= E10/4
+TAMPER_REJECT t11_K_t_too_small: FAILED: K_t >= 10^42 t^2
+TAMPER_REJECT t12_E10_tamper: FAILED: TAMPERED E10 term 1
+TAMPER_REJECT t13_zeta_aplus_tamper: FAILED: TAMPERED zeta*a_+
+TAMPER_REJECT t14_cbox_tamper: FAILED: TAMPERED c_box
+TAMPER_REJECT t15_cube_ratio_tamper: FAILED: TAMPERED cube A >= 4
+TAMPER_REJECT t16_eps_star_tamper: FAILED: TAMPERED eps_*
+TAMPER_TESTS_REJECTED=16/16

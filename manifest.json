@@ -1,0 +1,60 @@
+{
+  "files": [
+    {
+      "bytes": 7325,
+      "path": "README.md",
+      "sha256": "00475f16be7afff743d21d750deaa524a1761bc60d3353957e710ead0a105089"
+    },
+    {
+      "bytes": 2193,
+      "path": "check_output.txt",
+      "sha256": "0b503f337a751ad9d94f76d9fc881e0ca7146e0d3559831eb744f5bd269ecd65"
+    },
+    {
+      "bytes": 515,
+      "path": "data/cert_summary.json",
+      "sha256": "2c34b633ff97177edd685613f3c4fed3e2c9401959e009c19ab354263ab98d6e"
+    },
+    {
+      "bytes": 4970,
+      "path": "literature.md",
+      "sha256": "d84a7257d4f0a750e280937dd727502aac35023b3e1503d032b0059ddc2a9d85"
+    },
+    {
+      "bytes": 4193,
+      "path": "log.md",
+      "sha256": "7f998afbd9593ca85d211f0f9d46852e17de0661e8ec43d0f72ab059d66b37a9"
+    },
+    {
+      "bytes": 108108,
+      "path": "proof.md",
+      "sha256": "ebc6fe34af7779b2dd350ddba47ec05362d81038065cba8298c049056b5a1852"
+    },
+    {
+      "bytes": 7351,
+      "path": "src/independent_check.py",
+      "sha256": "762c964bd0341a61b4212c58e817e5098e784dfc924856f15d8cf0b78934d392"
+    },
+    {
+      "bytes": 53899,
+      "path": "src/verify_all.py",
+      "sha256": "79a40a9ed49de0b25cc003f8f9c7cbb3e3475e6b6268c54efc491d8248100f0f"
+    },
+    {
+      "bytes": 408,
+      "path": "trace/README.md",
+      "sha256": "6f995b3acbc045100310e67ef845a2a1298241948c2d50a1e5b4f83eb6935a4e"
+    },
+    {
+      "bytes": 2692,
+      "path": "trace/events.jsonl",
+      "sha256": "f7130b2161d180bd92ee4016cc1d70ccf335396ca7ce7d5f7a6860d7d9719a4d"
+    },
+    {
+      "bytes": 1258,
+      "path": "verify.sh",
+      "sha256": "670092e57e4403b72f2a1d7993148cc682fda4f7dc678a1c997f41314ee39dc6"
+    }
+  ],
+  "schema": "physics-commons-manifest-v1"
+}
